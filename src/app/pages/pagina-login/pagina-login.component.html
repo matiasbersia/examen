@@ -1,0 +1,19 @@
+<div class="cont">
+    <div class="cont_login">
+        <div class="cont_input">
+            <label for=""> gmail
+                <input [ngClass]="{'input_error': usuarioIncorrecto}" type="text" [(ngModel)]="usuario" maxlength="50" placeholder="ingresar email">
+            </label>
+            <label for=""> contraseña
+                <input [ngClass]="{'input_error': passwordIncorrecta}" type="text" [(ngModel)]="password" minlength="8" maxlength="25" placeholder="ingresar contraseña" required>
+            </label>
+            <div class="cont_texto">
+                <p>{{texto}}</p>
+            </div>
+        </div>
+        <div class="cont_botones">
+            <button (click)="login()">iniciar sesion</button>
+            <button (click)="registro()">registrarse</button>
+        </div>
+    </div>
+</div>

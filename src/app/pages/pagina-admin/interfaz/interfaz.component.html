@@ -1,0 +1,50 @@
+<div class="cont_interfaz">
+    <div class="interfaz">
+        <div class="buscar">
+            <div class="cont_buscar">
+                <label *ngIf="tipo_entrada ==='pedidos'">id
+                    <input type="text" [(ngModel)]="inputBuscar.id" name="buscarId">
+                </label>
+                <label *ngIf="tipo_entrada ==='productos'">id
+                    <input type="text" [(ngModel)]="inputBuscar.id" name="buscarIdProducto">
+                </label>
+                <label *ngIf="tipo_entrada ==='pedidos'">email/usuario
+                    <input type="text"  name="buscarEmail">
+                </label>
+            </div>
+                <div class="cont_botones">
+                    <button  (click)="buscarProducto(inputProducto.id)">buscar</button>
+                </div>
+        </div>
+        <div class="cont_opciones">
+            <div class="opciones">
+                <label *ngIf="tipo_entrada ==='productos'">id
+                    <input type="number"  [(ngModel)]="inputProducto.id">
+                </label>
+                <label *ngIf="tipo_entrada ==='productos'">nombre
+                    <input type="text" [(ngModel)]="inputProducto.nombre">
+                </label>
+                <label *ngIf="tipo_entrada ==='productos'" >img
+                    <input type="text" [(ngModel)]="inputProducto.img">
+                </label>
+                <label *ngIf="tipo_entrada ==='productos'">precio_unitario
+                    <input type="number"[(ngModel)]="inputProducto.precio_unitario">
+                </label>
+                <label *ngIf="tipo_entrada ==='productos'"  >stock
+                    <input type="number"[(ngModel)]="inputProducto.stock">
+                </label>
+
+                 <label class="id_label" *ngIf="tipo_entrada ==='pedidos'">id
+                    <input type="number" [(ngModel)]="inputIdPedido">
+                </label>
+            </div>
+            <div class="cont_botones_o">
+                <button class="b_s" *ngIf="tipo_entrada ==='pedidos'" (click)="seleccionarPedido()">Seleccionar</button>
+                <button *ngIf="tipo_entrada === 'productos'" (click)="crearProducto()">crear</button>
+                <button *ngIf="tipo_entrada ==='productos'"  (click)="actualizarProducto(inputProducto.id)">actualizar</button>
+                <button (click)="borrarProducto(inputProducto.id)" *ngIf="tipo_entrada === 'productos'" >borrar</button>
+                <button  *ngIf="tipo_entrada === 'pedidos'" >cancelar pedido</button>
+            </div>
+        </div>
+    </div>
+</div>

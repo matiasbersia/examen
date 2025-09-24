@@ -1,0 +1,39 @@
+<div class="cont_interfaz">
+    <div class="interfaz">
+        <div class="buscar">
+            <div class="cont_buscar">
+                <label >id
+                    <input type="text"  [(ngModel)]="buscarUsuario">
+                </label>
+                <label >email
+                    <input type="text" [(ngModel)]="buscarUsuario">
+                </label>
+                
+            </div>
+                <div class="cont_botones">
+                    <button >buscar</button>
+                </div>
+        </div>
+        <div class="cont_opciones">
+            <div class="opciones">
+                <label >id
+                    <input type="number" [(ngModel)]="inputUsuario.id">
+                </label>
+                <label >email
+                    <input type="text"  [(ngModel)]="inputUsuario.email">
+                </label>
+                <label >contraseña
+                    <input type="text" [(ngModel)]="inputUsuario.contra">
+                </label>
+                <label >id_rol
+                    <input type="number" [(ngModel)]="inputUsuario.id_rol" value=1>
+                </label>
+            </div>
+            <div class="cont_botones_o">
+                <button (click)="crearUsuario()" >crear</button>
+                <button (click)="actualizarUsuario()">actualizar</button>
+                <button (click)="borrarUsuario(inputUsuario.id)">borrar</button>
+            </div>
+        </div>
+    </div>
+</div>

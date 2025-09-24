@@ -1,0 +1,8 @@
+button{
+    background-color: rgb(246, 77, 77);
+    color: white;
+    text-shadow: 1.5px 1.5px 0px black;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    font-size: 20px;
+}

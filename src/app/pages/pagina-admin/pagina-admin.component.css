@@ -1,0 +1,21 @@
+main{
+    height: 91.5vh;
+    background-image: url('../../../../public/img/fondo1.jpg');
+    background-size: cover; 
+    background-position: center;
+}
+.tablas{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    gap: 20px;
+    
+}
+.cont_tabla1{
+    background-color: rgba(255, 255, 255, 0.705);
+    width: 80%;
+}
+.cont_tabla2{
+    width: 60%;
+}

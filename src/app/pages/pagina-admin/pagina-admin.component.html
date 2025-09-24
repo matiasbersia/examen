@@ -1,0 +1,32 @@
+<header>
+    <app-nav-bar-admin [rol]="rol"  (cambioTabla)="cambioTabla($event)"></app-nav-bar-admin>
+</header>
+<main>
+    <section class="cont_interfaz">
+        <app-interfaz 
+    [tipo_entrada]="seleccion_tabla " 
+    (seleccionarPedidoEvent)="cargarPedidoProducto($event)">
+</app-interfaz>
+
+    </section>
+    <section class="tablas">
+        <div class="cont_tabla1">
+            <app-table 
+                *ngIf="seleccion_tabla  === 'productos'" 
+                [columnas]="columnasProductos" 
+                [datos]="productos">
+            </app-table>
+            <app-table 
+                *ngIf="seleccion_tabla  === 'pedidos'" 
+                [columnas]="columnasPedidos" 
+                [datos]="pedidos">
+            </app-table>
+        </div>
+        <div class="cont_tabla2" *ngIf="seleccion_tabla  ==='pedidos'">
+            <app-table 
+                *ngIf="seleccion_tabla  === 'pedidos'" 
+                [columnas]="['id_producto', 'cantidad','precio_unitario']" [datos]="pedidoProducto">
+            </app-table>
+        </div>
+    </section>
+</main>

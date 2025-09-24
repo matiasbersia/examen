@@ -1,0 +1,27 @@
+
+.cont_botones{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0px;
+    gap: 30px;
+}
+.cont_botones button{
+    width: 100px;
+    height: 30px;
+}
+main{
+    background-image: url('../../../../public/img/fondo1.jpg');
+    background-size: cover; 
+    background-position: center;
+}
+button{
+    background-color: rgb(106, 159, 233);
+    color: white;
+    text-shadow: 1.5px 1.5px 0px black;
+    border: 2px solid rgb(0, 0, 0);
+    outline: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    font-size: 25px;
+}

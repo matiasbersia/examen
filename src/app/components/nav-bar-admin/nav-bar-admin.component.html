@@ -1,0 +1,11 @@
+<div class="cont_nav">
+    <div class="nav">
+        <div class="cont_botones" *ngIf="rol === 'admin'">
+            <button class="boton" (click)="boton_producto()">productos</button>
+            <button class="boton" (click)="boton_pedido()">pedidos</button>
+        </div>
+        <div class="cont_b_cerrar">
+            <app-boton-cerrar-sesion class="boton"></app-boton-cerrar-sesion>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,84 @@
+.cont_interfaz{
+    width: 100%;
+    padding: 10px 0px;
+    background-color: azure;
+    
+
+}
+.interfaz{
+    width: 100%;
+    
+}
+.buscar{
+    display: flex;
+    width: 100%;
+    min-height: 70px;
+    border-bottom: 2px solid black;
+}
+.cont_buscar{
+    width: 80%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+}
+
+.cont_botones button{
+    width: 150px;
+    height: 50px;
+    margin: 2.5px 0px;
+}
+.cont_opciones{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px 0px;
+
+    background-color: azure;
+    min-height: 100px;
+}
+.opciones{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 70%;
+
+}
+.opciones label{
+    display: flex;
+    flex-direction: column;
+    width: 33%;
+    text-align: center;
+}
+.opciones label input{
+    height: 20px;
+    gap: 5px;
+}
+.id_label{
+    background-color: greenyellow;
+}
+.cont_botones_o{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 10%;
+}
+.cont_botones_o button{
+    height: 40px;
+}
+.b_s{
+    background-color: greenyellow;
+}
+button{
+    background-color: rgb(106, 159, 233);
+    color: white;
+    text-shadow: 1.5px 1.5px 0px black;
+    border: 2px solid rgb(0, 0, 0);
+    outline: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    font-size: 25px;
+}

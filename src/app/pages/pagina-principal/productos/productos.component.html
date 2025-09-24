@@ -1,0 +1,14 @@
+<div class="cont_productos">
+    <div class="productos" *ngFor="let producto of productos">
+        <div class="cont_img">
+            <img [src]="'./img/'+producto.img" alt="{{producto.nombre}}">
+        </div>
+        <div class="cont_info">
+            <h2>{{producto.nombre}}</h2>
+            <p>{{producto.precio_unitario}} $</p>
+        </div>
+        <div class="cont_boton">
+            <button>Añadir al carro</button>
+        </div>
+    </div>
+</div>
